@@ -1,5 +1,5 @@
-# Ex.07 Restaurant Website
-## Date:
+# Ex.05 Restaurant Website
+## Date:27/11/2026
 
 ## AIM:
 To develop a static Restaurant website to display the food items and services provided by them.
@@ -32,1060 +32,757 @@ Publish the website in the given URL.
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Royal Spice | Administration</title>
-    <link rel="stylesheet" href="style.css">
-</head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Royal Spice | Authentic Indian Cuisine</title>
 
-<body>
+<style>
 
-    <!-- Header -->
-    <header class="site-header">
-        <a class="brand" href="index.html">
-            <span class="brandmark">✦</span>
-            <span>
-                ROYAL <b>SPICE</b>
-                <small>AUTHENTIC INDIAN CUISINE</small>
-            </span>
-        </a>
-    </header>
+/* GENERAL */
 
-    <!-- Navigation Bar -->
-    <nav class="navbar">
-        <a href="index.html">Home</a>
-        <a href="menu.html">Menu</a>
-        <a class="active" href="administration.html">Administration</a>
-        <a href="contact.html">Contact Us</a>
-    </nav>
-
-    <!-- Main Content -->
-    <main class="container">
-
-        <!-- Page Heading -->
-        <section class="page-heading">
-            <p class="eyebrow">THE PEOPLE BEHIND THE EXPERIENCE</p>
-            <h1>Our Administration</h1>
-            <p>
-                Meet the team committed to quality,
-                service and hospitality.
-            </p>
-        </section>
-
-        <!-- Team Grid -->
-        <div class="team-grid">
-
-            <!-- General Manager -->
-            <article class="team-card">
-                <img
-                    src="https://images.unsplash.com/photo-15686024711227832951cc4c5?auto=format&fit=crop&w=600&q=80"
-                    alt="Restaurant manager">
-
-                <h3>Arun Kumar</h3>
-                <p>General Manager</p>
-            </article>
-
-            <!-- Operations Manager -->
-            <article class="team-card">
-                <img
-                    src="https://images.unsplash.com/photo-158048994476115a19d654956?auto=format&fit=crop&w=600&q=80"
-                    alt="Operations manager">
-
-                <h3>Priya Sharma</h3>
-                <p>Operations Manager</p>
-            </article>
-
-            <!-- Head Chef -->
-            <article class="team-card">
-                <img
-                    src="https://images.unsplash.com/photo-150064876779100dcc994a43e?auto=format&fit=crop&w=600&q=80"
-                    alt="Head chef">
-
-                <h3>Rahul Dev</h3>
-                <p>Head Chef</p>
-            </article>
-
-            <!-- HR Manager -->
-            <article class="team-card">
-                <img
-                    src="https://images.unsplash.com/photo-153452874177553994a69daeb?auto=format&fit=crop&w=600&q=80"
-                    alt="HR manager">
-
-                <h3>Ananya Rao</h3>
-                <p>HR Manager</p>
-            </article>
-
-            <!-- Finance Manager -->
-            <article class="team-card">
-                <img
-                    src="https://images.unsplash.com/photo-15070032111690a1dd7228f2d?auto=format&fit=crop&w=600&q=80"
-                    alt="Finance manager">
-
-                <h3>Vikram Singh</h3>
-                <p>Finance Manager</p>
-            </article>
-
-            <!-- Customer Relations Manager -->
-            <article class="team-card">
-                <img
-                    src="https://images.unsplash.com/photo-154400531394ddf0286df2?auto=format&fit=crop&w=600&q=80"
-                    alt="Customer relations manager">
-
-                <h3>Meera Nair</h3>
-                <p>Customer Relations Manager</p>
-            </article>
-
-        </div>
-
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <p>
-            © 2026 Royal Spice Restaurant · Designed by
-            <strong>Mugilvannan S</strong>
-        </p>
-    </footer>
-
-</body>
-</html>
-
-```
-```
-
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Royal Spice | Contact Us</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-
-    <!-- Header -->
-    <header class="site-header">
-        <a class="brand" href="index.html">
-            <span class="brandmark">✦</span>
-            <span>
-                ROYAL <b>SPICE</b>
-                <small>AUTHENTIC INDIAN CUISINE</small>
-            </span>
-        </a>
-    </header>
-
-    <!-- Navigation Bar -->
-    <nav class="navbar">
-        <a href="index.html">Home</a>
-        <a href="menu.html">Menu</a>
-        <a href="administration.html">Administration</a>
-        <a class="active" href="contact.html">Contact Us</a>
-    </nav>
-
-    <!-- Main Content -->
-    <main class="container">
-
-        <!-- Page Heading -->
-        <section class="page-heading">
-            <p class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</p>
-            <h1>Contact Us</h1>
-            <p>Visit us, call us or send us an email.</p>
-        </section>
-
-        <!-- Contact Layout -->
-        <section class="contact-layout">
-
-            <!-- Contact Information -->
-            <div class="contact-panel">
-
-                <h2>Get in Touch</h2>
-
-                <div class="contact-item">
-                    <span>⌖</span>
-                    <div>
-                        <h3>Address</h3>
-                        <p>
-                            12, Grand Spice Avenue,<br>
-                            Anna Nagar, Chennai,
-                            Tamil Nadu 600040, India
-                        </p>
-                    </div>
-                </div>
-
-                <div class="contact-item">
-                    <span>☎</span>
-                    <div>
-                        <h3>Phone</h3>
-                        <p>+91 98765 43210</p>
-                    </div>
-                </div>
-
-                <div class="contact-item">
-                    <span>✉</span>
-                    <div>
-                        <h3>Email</h3>
-                        <p>hello@royalspice.example</p>
-                    </div>
-                </div>
-
-                <div class="contact-item">
-                    <span>◷</span>
-                    <div>
-                        <h3>Opening Hours</h3>
-                        <p>
-                            Monday – Sunday:
-                            11:00 AM – 10:30 PM
-                        </p>
-                    </div>
-                </div>
-
-            </div>
-
-            <!-- Contact Note -->
-            <div class="contact-note">
-
-                <h2>Come hungry. Leave happy.</h2>
-
-                <p>
-                    Whether you are planning a family lunch,
-                    a casual dinner or a special celebration,
-                    our team is ready to welcome you.
-                </p>
-
-                <div class="map-placeholder">
-                    ROYAL SPICE
-                    <br>
-                    <small>Anna Nagar · Chennai</small>
-                </div>
-
-            </div>
-
-        </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <p>
-            © 2026 Royal Spice Restaurant · Designed by
-            <strong>Mugilvannan S</strong>
-        </p>
-    </footer>
-
-</body>
-</html>
-
-```
-```
-
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Royal Spice | Home</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-
-    <!-- Header -->
-    <header class="site-header">
-        <a class="brand" href="index.html">
-            <span class="brandmark">✦</span>
-            <span>
-                ROYAL <b>SPICE</b>
-                <small>AUTHENTIC INDIAN CUISINE</small>
-            </span>
-        </a>
-    </header>
-
-    <!-- Navigation Bar -->
-    <nav class="navbar">
-        <a class="active" href="index.html">Home</a>
-        <a href="menu.html">Menu</a>
-        <a href="administration.html">Administration</a>
-        <a href="contact.html">Contact Us</a>
-    </nav>
-
-    <!-- Main Content -->
-    <main class="container">
-
-        <!-- Hero Section -->
-        <section class="hero">
-            <div class="hero-content">
-
-                <p class="eyebrow">A TASTE OF TRADITION</p>
-
-                <h1>
-                    Celebrate Flavours.<br>
-                    Share Happiness.
-                </h1>
-
-                <p>
-                    Discover authentic Indian recipes, freshly prepared
-                    with aromatic spices and the finest ingredients.
-                    Make every meal a royal experience.
-                </p>
-
-                <a class="button" href="menu.html">
-                    EXPLORE OUR MENU
-                </a>
-
-            </div>
-        </section>
-
-        <!-- Home Cards Section -->
-        <section class="home-cards">
-
-            <!-- Special Menu -->
-            <article class="feature-card">
-                <h2>Our Special Menu</h2>
-
-                <img
-                    src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=900&q=85"
-                    alt="Indian curry">
-
-                <p>
-                    Traditional favourites and chef's specials,
-                    prepared fresh every day.
-                </p>
-
-                <a href="menu.html" class="text-link">
-                    View all dishes →
-                </a>
-            </article>
-
-            <!-- Restaurant -->
-            <article class="feature-card">
-                <h2>Gather Around</h2>
-
-                <img
-                    src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=85"
-                    alt="Restaurant dining area">
-
-                <p>
-                    A warm, welcoming place for family dinners,
-                    celebrations and friends.
-                </p>
-
-                <a href="contact.html" class="text-link">
-                    Plan your visit →
-                </a>
-            </article>
-
-            <!-- Team -->
-            <article class="feature-card">
-                <h2>Meet Our Team</h2>
-
-                <img
-                    src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=900&q=85"
-                    alt="Chef preparing food">
-
-                <p>
-                    Our passionate team brings care, creativity
-                    and hospitality to your table.
-                </p>
-
-                <a href="administration.html" class="text-link">
-                    Meet the team →
-                </a>
-            </article>
-
-        </section>
-
-        <!-- Welcome Section -->
-        <section class="welcome">
-
-            <h2>Welcome to Royal Spice</h2>
-
-            <p>
-                From comforting classics to celebratory feasts,
-                every plate is made to bring people together.
-                We believe great food begins with quality ingredients,
-                careful preparation and a generous serving of hospitality.
-            </p>
-
-        </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <p>
-            © 2026 Royal Spice Restaurant · Designed by
-            <strong>Mugilvannan S</strong>
-        </p>
-    </footer>
-
-</body>
-</html>
-
-```
-```
-
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Royal Spice | Menu</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-
-    <!-- Header -->
-    <header class="site-header">
-        <a class="brand" href="index.html">
-            <span class="brandmark">✦</span>
-            <span>
-                ROYAL <b>SPICE</b>
-                <small>AUTHENTIC INDIAN CUISINE</small>
-            </span>
-        </a>
-    </header>
-
-    <!-- Navigation Bar -->
-    <nav class="navbar">
-        <a href="index.html">Home</a>
-        <a class="active" href="menu.html">Menu</a>
-        <a href="administration.html">Administration</a>
-        <a href="contact.html">Contact Us</a>
-    </nav>
-
-    <!-- Main Content -->
-    <main class="container">
-
-        <!-- Page Heading -->
-        <section class="page-heading">
-            <p class="eyebrow">FRESHLY PREPARED FOR YOU</p>
-            <h1>Our Menu</h1>
-            <p>Explore a selection of our most-loved dishes.</p>
-        </section>
-
-        <!-- Menu Grid -->
-        <div class="menu-grid">
-
-            <!-- Paneer Butter Masala -->
-            <article class="food-card">
-                <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=700&q=80"
-                    alt="Paneer butter masala">
-                <div>
-                    <h3>Paneer Butter Masala</h3>
-                    <p>Cottage cheese in a creamy tomato gravy.</p>
-                    <b>₹240</b>
-                </div>
-            </article>
-
-            <!-- Chicken Biryani -->
-            <article class="food-card">
-                <img src="https://images.unsplash.com/photo-1589302168068964664d93dc0?auto=format&fit=crop&w=700&q=80"
-                    alt="Chicken biryani">
-                <div>
-                    <h3>Chicken Biryani</h3>
-                    <p>Fragrant basmati rice with spiced chicken.</p>
-                    <b>₹280</b>
-                </div>
-            </article>
-
-            <!-- Butter Chicken -->
-            <article class="food-card">
-                <img src="https://images.unsplash.com/photo-16038945843735ac82b2ae398?auto=format&fit=crop&w=700&q=80"
-                    alt="Butter chicken">
-                <div>
-                    <h3>Butter Chicken</h3>
-                    <p>Tender chicken in a rich buttery sauce.</p>
-                    <b>₹290</b>
-                </div>
-            </article>
-
-            <!-- Masala Dosa -->
-            <article class="food-card">
-                <img src="https://images.unsplash.com/photo-1625944525533473f1a3d54e7?auto=format&fit=crop&w=700&q=80"
-                    alt="Masala dosa">
-                <div>
-                    <h3>Masala Dosa</h3>
-                    <p>Crisp dosa served with potato masala.</p>
-                    <b>₹110</b>
-                </div>
-            </article>
-
-            <!-- Chole Bhature -->
-            <article class="food-card">
-                <img src="https://images.unsplash.com/photo-1631452180519c014fe946bc7?auto=format&fit=crop&w=700&q=80"
-                    alt="Chole bhature">
-                <div>
-                    <h3>Chole Bhature</h3>
-                    <p>Spiced chickpeas with fluffy fried bread.</p>
-                    <b>₹160</b>
-                </div>
-            </article>
-
-            <!-- Tandoori Chicken -->
-            <article class="food-card">
-                <img src="https://images.unsplash.com/photo-15746538530275d3ac2f7e9a3?auto=format&fit=crop&w=700&q=80"
-                    alt="Tandoori chicken">
-                <div>
-                    <h3>Tandoori Chicken</h3>
-                    <p>Yoghurt-marinated chicken roasted in a tandoor.</p>
-                    <b>₹320</b>
-                </div>
-            </article>
-
-            <!-- Garden Veg Pizza -->
-            <article class="food-card">
-                <img src="https://images.unsplash.com/photo-1565299624946b28f40a0ae38?auto=format&fit=crop&w=700&q=80"
-                    alt="Vegetable pizza">
-                <div>
-                    <h3>Garden Veg Pizza</h3>
-                    <p>Cheese, garden vegetables and herbs.</p>
-                    <b>₹220</b>
-                </div>
-            </article>
-
-            <!-- Masala Pasta -->
-            <article class="food-card">
-                <img src="https://images.unsplash.com/photo-1555949963ff9fe0c870eb?auto=format&fit=crop&w=700&q=80"
-                    alt="Pasta">
-                <div>
-                    <h3>Masala Pasta</h3>
-                    <p>Pasta tossed in a lightly spiced sauce.</p>
-                    <b>₹190</b>
-                </div>
-            </article>
-
-            <!-- Classic Veg Burger -->
-            <article class="food-card">
-                <img src="https://images.unsplash.com/photo-156890134637523c9450c58cd?auto=format&fit=crop&w=700&q=80"
-                    alt="Burger">
-                <div>
-                    <h3>Classic Veg Burger</h3>
-                    <p>Vegetable patty, lettuce and house sauce.</p>
-                    <b>₹150</b>
-                </div>
-            </article>
-
-            <!-- Gulab Jamun -->
-            <article class="food-card">
-                <img src="https://images.unsplash.com/photo-15873141684853236d6710814?auto=format&fit=crop&w=700&q=80"
-                    alt="Gulab jamun">
-                <div>
-                    <h3>Gulab Jamun</h3>
-                    <p>Soft milk dumplings in cardamom syrup.</p>
-                    <b>₹90</b>
-                </div>
-            </article>
-
-            <!-- Vanilla Sundae -->
-            <article class="food-card">
-                <img src="https://images.unsplash.com/photo-14884771819466428a0291777?auto=format&fit=crop&w=700&q=80"
-                    alt="Ice cream dessert">
-                <div>
-                    <h3>Vanilla Sundae</h3>
-                    <p>Creamy vanilla ice cream with toppings.</p>
-                    <b>₹120</b>
-                </div>
-            </article>
-
-            <!-- Fresh Lime Cooler -->
-            <article class="food-card">
-                <img src="https://images.unsplash.com/photo-1546173159315724a31696?auto=format&fit=crop&w=700&q=80"
-                    alt="Fresh lime drink">
-                <div>
-                    <h3>Fresh Lime Cooler</h3>
-                    <p>Refreshing lime, mint and sparkling water.</p>
-                    <b>₹80</b>
-                </div>
-            </article>
-
-        </div>
-
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <p>
-            © 2026 Royal Spice Restaurant · Designed by
-            <strong>Mugilvannan S</strong>
-        </p>
-    </footer>
-
-</body>
-</html>
-
-
-```
-```
-
-/* Global Settings */
 * {
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
-}
-
-html {
     scroll-behavior: smooth;
 }
 
 body {
-    margin: 0;
-    background: #f1f2ed;
-    color: #202b25;
-    font-family: Georgia, 'Times New Roman', serif;
-    line-height: 1.6;
-}
-
-/* Header */
-.site-header {
-    height: 150px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.brand {
-    display: flex;
-    align-items: center;
-    gap: 17px;
-    text-decoration: none;
-    color: #244b3d;
+    background: #f3f3ed;
+    color: #203b30;
     font-family: Georgia, serif;
-    font-size: clamp(27px, 4vw, 43px);
-    font-weight: bold;
-    letter-spacing: 7px;
 }
 
-.brand b {
-    color: #b87935;
-}
+/* HEADER */
 
-.brand small {
-    display: block;
-    font: bold 10px Arial, sans-serif;
-    letter-spacing: 3px;
+header {
     text-align: center;
-    margin-top: 3px;
-    color: #7a8c80;
+    padding: 25px 10px;
 }
 
-.brandmark {
-    font-size: 62px;
-    color: #b87935;
-    transform: rotate(-18deg);
+.logo {
+    font-size: 48px;
+    font-weight: bold;
+    letter-spacing: 6px;
+    color: #204536;
 }
 
-/* Navigation */
-.navbar {
-    margin: 0 auto 38px;
-    width: 91.5%;
-    min-height: 62px;
-    background: #253c32;
-    border-radius: 20px;
+.logo span {
+    color: #b77b36;
+}
+
+.tagline {
+    font-family: Arial, sans-serif;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-top: 8px;
+    color: #65746c;
+}
+
+/* NAVIGATION */
+
+nav {
+    background: #203d32;
+    margin: 15px 3%;
+    padding: 15px;
+    border-radius: 23px;
     display: flex;
-    align-items: center;
     justify-content: space-around;
-    padding: 8px 15px;
+    align-items: center;
+    flex-wrap: wrap;
     gap: 10px;
 }
 
-.navbar a {
-    color: #fff;
-    text-decoration: none;
-    font: bold clamp(15px, 2vw, 23px) Arial, sans-serif;
-    padding: 8px 13px;
-    border-radius: 10px;
-}
-
-.navbar a:hover,
-.navbar a.active {
-    background: #b87935;
-    color: #fff;
-}
-
-/* Container */
-.container {
-    width: 91.5%;
-    max-width: 1400px;
-    margin: 0 auto;
-}
-
-/* Hero Section */
-.hero {
-    min-height: 320px;
-    border-radius: 22px;
-    overflow: hidden;
-    background:
-        linear-gradient(
-            90deg,
-            rgba(17, 35, 27, .86),
-            rgba(17, 35, 27, .22)
-        ),
-        url('https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1800&q=90')
-        center 48%/cover;
-    display: flex;
-    align-items: center;
-    padding: 42px 5%;
-    color: #fff;
-}
-
-.hero-content {
-    max-width: 650px;
-}
-
-.eyebrow {
-    font: bold 12px Arial, sans-serif;
-    letter-spacing: 3px;
-    color: #b87935;
-}
-
-.hero .eyebrow {
-    color: #f1c88e;
-}
-
-.hero h1 {
-    font-size: clamp(36px, 5vw, 58px);
-    line-height: 1.08;
-    margin: 10px 0 15px;
-}
-
-.hero p:not(.eyebrow) {
-    font-size: 17px;
-    max-width: 620px;
-}
-
-/* Button */
-.button {
-    display: inline-block;
-    margin-top: 14px;
-    background: #c18442;
+nav a {
     color: white;
     text-decoration: none;
-    padding: 12px 22px;
-    border-radius: 7px;
-    font: bold 12px Arial, sans-serif;
-    letter-spacing: 1px;
-}
-
-/* Home Cards */
-.home-cards {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
-    margin: 24px 0;
-}
-
-.feature-card {
-    background: #f5e5d3;
-    border-radius: 22px;
-    padding: 24px 22px 26px;
-    box-shadow: 0 5px 16px #263b3010;
-}
-
-.feature-card h2 {
-    font-size: 27px;
-    margin: 0 0 20px;
-    color: #202b25;
-}
-
-.feature-card img {
-    width: 100%;
-    height: 190px;
-    object-fit: cover;
-    border-radius: 4px;
-}
-
-.feature-card p {
-    margin: 12px 0;
-}
-
-.text-link {
-    color: #285441;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
     font-weight: bold;
+    padding: 12px 18px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #b77b36;
+}
+
+/* COMMON SECTION */
+
+section {
+    padding: 65px 4%;
+    text-align: center;
+}
+
+.small-title {
+    color: #b77b36;
+    letter-spacing: 4px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: 48px;
+    margin: 25px 0 15px;
+    color: #24503e;
+}
+
+.subtitle {
+    color: #69766e;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* HOME */
+
+#home {
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+    linear-gradient(rgba(22,48,36,0.72),
+    rgba(22,48,36,0.72)),
+    url("https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=1600");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    margin: 25px 3%;
+    border-radius: 20px;
+}
+
+.home-content {
+    max-width: 750px;
+    padding: 30px;
+}
+
+.home-content h1 {
+    color: white;
+    font-size: 55px;
+}
+
+.home-content p {
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+.gold-btn {
+    display: inline-block;
+    margin-top: 25px;
+    background: #b77b36;
+    color: white;
+    padding: 14px 30px;
     text-decoration: none;
+    border-radius: 10px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
 }
 
-/* Welcome Section */
-.welcome {
-    padding: 20px 4% 38px;
-    text-align: center;
-    max-width: 850px;
-    margin: auto;
+.gold-btn:hover {
+    background: #925d25;
 }
 
-.welcome h2 {
-    font-size: 30px;
-    margin-bottom: 5px;
+/* MENU */
+
+.menu-category {
+    margin-top: 55px;
+    text-align: left;
 }
 
-/* Page Heading */
-.page-heading {
-    text-align: center;
-    padding: 14px 0 28px;
+.category-title {
+    color: #24503e;
+    font-size: 32px;
+    border-left: 5px solid #b77b36;
+    padding-left: 15px;
+    margin-bottom: 25px;
 }
 
-.page-heading h1 {
-    font-size: 43px;
-    margin: 0;
-    color: #244b3d;
-}
-
-.page-heading p:last-child {
-    margin: 4px 0;
-    color: #647269;
-}
-
-/* Menu */
-.menu-grid {
+.menu-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    margin-bottom: 48px;
+    gap: 25px;
 }
 
 .food-card {
-    background: #f5e5d3;
-    border-radius: 15px;
+    background: #f7e7d5;
+    border-radius: 18px;
     overflow: hidden;
-    box-shadow: 0 5px 15px #263b3010;
+    text-align: left;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-7px);
 }
 
 .food-card img {
     width: 100%;
-    height: 190px;
-    object-fit: cover;
-    display: block;
-}
-
-.food-card div {
-    padding: 14px 18px 18px;
-}
-
-.food-card h3 {
-    margin: 0 0 5px;
-    font-size: 20px;
-}
-
-.food-card p {
-    margin: 0 0 8px;
-    color: #657168;
-    font-size: 14px;
-}
-
-.food-card b {
-    color: #a76528;
-}
-
-/* Team */
-.team-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
-    margin-bottom: 48px;
-}
-
-.team-card {
-    text-align: center;
-    background: #f5e5d3;
-    border-radius: 16px;
-    padding: 18px;
-    box-shadow: 0 5px 15px #263b3010;
-}
-
-.team-card img {
-    width: 100%;
     height: 230px;
     object-fit: cover;
-    border-radius: 10px;
 }
 
-.team-card h3 {
-    margin: 10px 0 0;
-    font-size: 21px;
+.food-info {
+    padding: 22px;
 }
 
-.team-card p {
-    margin: 2px 0;
-    color: #9a642f;
+.food-info h2 {
+    font-size: 24px;
+    margin-bottom: 12px;
+    color: #203b30;
+}
+
+.food-info p {
+    color: #69766e;
+    line-height: 1.6;
+}
+
+.price {
+    display: block;
+    color: #a36c2f;
+    font-weight: bold;
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+/* ADMINISTRATION */
+
+.admin-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.admin-card {
+    background: #f7e7d5;
+    border-radius: 18px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.admin-card:hover {
+    transform: translateY(-6px);
+}
+
+.admin-card img {
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #b77b36;
+    margin-bottom: 15px;
+}
+
+.admin-card h2 {
+    color: #203b30;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.admin-card p {
+    color: #a36c2f;
     font-weight: bold;
 }
 
-/* Contact */
-.contact-layout {
+/* CONTACT */
+
+.contact-container {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 25px;
-    margin: 0 0 50px;
+    gap: 30px;
+    margin-top: 45px;
+    text-align: left;
 }
 
-.contact-panel,
-.contact-note {
-    background: #f5e5d3;
+.contact-box {
+    background: #f7e7d5;
+    padding: 35px;
     border-radius: 18px;
-    padding: 28px;
 }
 
-.contact-panel h2,
-.contact-note h2 {
-    font-size: 28px;
-    margin: 0 0 20px;
+.contact-box h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
 }
 
-.contact-item {
-    display: flex;
-    gap: 15px;
-    margin: 18px 0;
-}
-
-.contact-item > span {
-    font-size: 25px;
-    color: #b87935;
-    width: 28px;
-}
-
-.contact-item h3 {
-    margin: 0;
+.contact-box p {
     font-size: 17px;
+    line-height: 2;
+    color: #65746c;
 }
 
-.contact-item p {
-    margin: 2px 0;
-    color: #59665e;
+.contact-box strong {
+    color: #203b30;
 }
 
-/* Map */
-.map-placeholder {
-    margin-top: 25px;
-    min-height: 155px;
-    border-radius: 12px;
-    background: linear-gradient(135deg, #d7dfd4, #b7c8b9);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    color: #294d3c;
-    font: bold 20px Arial, sans-serif;
-    letter-spacing: 2px;
+.contact-box input,
+.contact-box textarea {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border: 1px solid #d6c4ac;
+    border-radius: 8px;
+    background: #fffaf3;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.contact-box button {
+    border: none;
+    cursor: pointer;
+    background: #b77b36;
+    color: white;
+    padding: 14px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.contact-box button:hover {
+    background: #925d25;
+}
+
+/* FOOTER */
+
+footer {
+    background: #203d32;
+    color: white;
     text-align: center;
+    padding: 30px;
+    margin-top: 40px;
+    line-height: 2;
 }
 
-.map-placeholder small {
-    font-size: 12px;
-    margin-top: 5px;
-}
+/* RESPONSIVE */
 
-/* Footer */
-.footer {
-    margin-top: 25px;
-    background: #253c32;
-    color: #f6f1e8;
-    text-align: center;
-    padding: 19px 12px;
-    font: 14px Arial, sans-serif;
-}
-
-.footer p {
-    margin: 0;
-}
-
-.footer strong {
-    color: #f1c88e;
-}
-
-/* Tablet Responsive */
-@media (max-width: 800px) {
-
-    .site-header {
-        height: 120px;
-    }
-
-    .navbar {
-        width: 94%;
-        flex-wrap: wrap;
-        border-radius: 14px;
-        margin-bottom: 24px;
-    }
-
-    .navbar a {
-        font-size: 15px;
-        padding: 7px 9px;
-    }
-
-    .container {
-        width: 94%;
-    }
-
-    .home-cards,
-    .menu-grid,
-    .team-grid {
+@media(max-width: 850px) {
+    .menu-container,
+    .admin-container {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .contact-layout {
+    .contact-container {
         grid-template-columns: 1fr;
     }
 
-    .hero {
-        min-height: 300px;
+    h1 {
+        font-size: 38px;
     }
 }
 
-/* Mobile Responsive */
-@media (max-width: 540px) {
-
-    .brand {
+@media(max-width: 550px) {
+    .logo {
+        font-size: 30px;
         letter-spacing: 3px;
     }
 
-    .brandmark {
-        font-size: 45px;
+    nav {
+        flex-direction: column;
     }
 
-    .navbar {
-        justify-content: center;
+    nav a {
+        font-size: 17px;
     }
 
-    .navbar a {
-        font-size: 13px;
-    }
-
-    .home-cards,
-    .menu-grid,
-    .team-grid {
+    .menu-container,
+    .admin-container {
         grid-template-columns: 1fr;
     }
 
-    .feature-card img,
-    .food-card img {
-        height: 210px;
+    .home-content h1 {
+        font-size: 38px;
     }
 
-    .hero {
-        padding: 30px 7%;
-    }
-
-    .hero h1 {
-        font-size: 37px;
-    }
-
-    .page-heading h1 {
-        font-size: 35px;
-    }
-
-    .team-card img {
-        height: 280px;
+    section {
+        padding: 45px 5%;
     }
 }
 
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+    <div class="logo">✦ ROYAL <span>SPICE</span></div>
+    <div class="tagline">AUTHENTIC INDIAN CUISINE</div>
+</header>
+
+<!-- NAVIGATION -->
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#administration">Administration</a>
+    <a href="#contact">Contact Us</a>
+</nav>
+
+<!-- HOME -->
+
+<section id="home">
+
+    <div class="home-content">
+
+        <p class="small-title">WELCOME TO ROYAL SPICE</p>
+
+        <h1>Experience the Taste of India</h1>
+
+        <p>
+            Discover the authentic flavours of Indian cuisine.
+            Enjoy delicious food, traditional recipes and
+            unforgettable hospitality with your family and friends.
+        </p>
+
+        <a href="#menu" class="gold-btn">Explore Our Menu</a>
+
+    </div>
+
+</section>
+
+<!-- MENU -->
+
+<section id="menu">
+
+    <p class="small-title">FRESHLY PREPARED FOR YOU</p>
+    <h1>Our Menu</h1>
+
+    <p class="subtitle">
+        Explore a selection of our most-loved dishes.
+    </p>
+
+    <!-- CATEGORY 1: STARTERS -->
+
+    <div class="menu-category">
+
+        <h2 class="category-title">Starters</h2>
+
+        <div class="menu-container">
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=700" alt="Veg Samosa">
+                <div class="food-info">
+                    <h2>Veg Samosa</h2>
+                    <p>Crispy pastry filled with spiced potatoes.</p>
+                    <span class="price">₹50</span>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=700" alt="Paneer Tikka">
+                <div class="food-info">
+                    <h2>Paneer Tikka</h2>
+                    <p>Grilled paneer with Indian spices.</p>
+                    <span class="price">₹180</span>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=700" alt="Onion Pakora">
+                <div class="food-info">
+                    <h2>Onion Pakora</h2>
+                    <p>Crispy onion fritters with spices.</p>
+                    <span class="price">₹90</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- CATEGORY 2: MAIN COURSE -->
+
+    <div class="menu-category">
+
+        <h2 class="category-title">Main Course</h2>
+
+        <div class="menu-container">
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=700" alt="Chicken Biryani">
+                <div class="food-info">
+                    <h2>Chicken Biryani</h2>
+                    <p>Traditional aromatic chicken biryani with basmati rice.</p>
+                    <span class="price">₹250</span>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=700" alt="Butter Chicken">
+                <div class="food-info">
+                    <h2>Butter Chicken</h2>
+                    <p>Tender chicken in a rich buttery sauce.</p>
+                    <span class="price">₹280</span>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=700" alt="Paneer Butter Masala">
+                <div class="food-info">
+                    <h2>Paneer Butter Masala</h2>
+                    <p>Cottage cheese in creamy tomato gravy.</p>
+                    <span class="price">₹220</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- CATEGORY 3: INDIAN BREADS -->
+
+    <div class="menu-category">
+
+        <h2 class="category-title">Indian Breads</h2>
+
+        <div class="menu-container">
+
+            <div class="food-card">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.AEPyDAyuObOdXvjiSWB1xgHaJ1?r=0&w=928&h=1232&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Butter Naan">
+                <div class="food-info">
+                    <h2>Butter Naan</h2>
+                    <p>Soft Indian bread topped with butter.</p>
+                    <span class="price">₹60</span>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1626074353765-517a681e40be?w=700" alt="Tandoori Roti">
+                <div class="food-info">
+                    <h2>Tandoori Roti</h2>
+                    <p>Traditional whole wheat bread.</p>
+                    <span class="price">₹40</span>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=700" alt="Parotta">
+                <div class="food-info">
+                    <h2>Parotta</h2>
+                    <p>Flaky and layered Indian flatbread.</p>
+                    <span class="price">₹50</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- CATEGORY 4: DESSERTS -->
+
+    <div class="menu-category">
+
+        <h2 class="category-title">Desserts</h2>
+
+        <div class="menu-container">
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=700" alt="Chocolate Cake">
+                <div class="food-info">
+                    <h2>Chocolate Cake</h2>
+                    <p>Rich and delicious chocolate dessert.</p>
+                    <span class="price">₹120</span>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=700" alt="Ice Cream">
+                <div class="food-info">
+                    <h2>Ice Cream</h2>
+                    <p>Delicious and creamy ice cream.</p>
+                    <span class="price">₹90</span>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=700" alt="Fruit Dessert">
+                <div class="food-info">
+                    <h2>Fruit Dessert</h2>
+                    <p>Fresh fruits with a sweet creamy topping.</p>
+                    <span class="price">₹110</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+<!-- ADMINISTRATION -->
+
+<section id="administration">
+
+    <p class="small-title">THE PEOPLE BEHIND THE EXPERIENCE</p>
+
+    <h1>Our Administration</h1>
+
+    <p class="subtitle">
+        Meet the team committed to quality, service and hospitality.
+    </p>
+
+    <div class="admin-container">
+
+        <div class="admin-card">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=300" alt="Restaurant manager">
+            <h2>Arun Kumar</h2>
+            <p>General Manager</p>
+        </div>
+
+        <div class="admin-card">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=300" alt="Operations manager">
+            <h2>Priya Sharma</h2>
+            <p>Operations Manager</p>
+        </div>
+
+        <div class="admin-card">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300" alt="Head chef">
+            <h2>Rahul Dev</h2>
+            <p>Head Chef</p>
+        </div>
+
+        <div class="admin-card">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=300" alt="HR manager">
+            <h2>Ananya Rao</h2>
+            <p>HR Manager</p>
+        </div>
+
+        <div class="admin-card">
+            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=300" alt="Finance manager">
+            <h2>Vikram Singh</h2>
+            <p>Finance Manager</p>
+        </div>
+
+        <div class="admin-card">
+            <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=300" alt="Customer relations manager">
+            <h2>Meera Nair</h2>
+            <p>Customer Relations Manager</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+    <p class="small-title">WE WOULD LOVE TO HEAR FROM YOU</p>
+
+    <h1>Contact Us</h1>
+
+    <p class="subtitle">
+        Visit us, call us or send us an email.
+    </p>
+
+    <div class="contact-container">
+
+        <div class="contact-box">
+
+            <h2>Get in Touch</h2>
+
+            <p>
+                <strong>⌖ Address</strong><br>
+                12, Grand Spice Avenue,<br>
+                Anna Nagar, Chennai,<br>
+                Tamil Nadu 600040, India
+            </p>
+
+            <br>
+
+            <p>
+                <strong>☎ Phone</strong><br>
+                +91 98765 43210
+            </p>
+
+            <br>
+
+            <p>
+                <strong>✉ Email</strong><br>
+                royalspice@example.com
+            </p>
+
+            <br>
+
+            <p>
+                <strong>Opening Hours</strong><br>
+                Monday – Sunday<br>
+                11:00 AM – 10:30 PM
+            </p>
+
+        </div>
+
+        <div class="contact-box">
+
+            <h2>Come hungry. Leave happy.</h2>
+
+            <p>
+                Whether you are planning a family lunch,
+                a casual dinner or a special celebration,
+                our team is ready to welcome you.
+            </p>
+
+            <br>
+
+            <form onsubmit="sendMessage(event)">
+
+                <input type="text" placeholder="Your Name" required>
+
+                <input type="email" placeholder="Your Email" required>
+
+                <input type="tel" placeholder="Phone Number" required>
+
+                <textarea rows="5" placeholder="Your Message" required></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h2>✦ ROYAL SPICE</h2>
+
+    <p>Authentic Indian Cuisine</p>
+
+    <p>© 2026 Royal Spice. All Rights Reserved.</p>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+function sendMessage(event) {
+    event.preventDefault();
+
+    alert("Thank you! Your message has been received.");
+
+    event.target.reset();
+}
+
+</script>
+
+</body>
+</html>
+
 ```
+   
 
 
 ## OUTPUT:
+<img width="1912" height="876" alt="Screenshot 2026-12-08 110843" src="https://github.com/user-attachments/assets/45b490e1-c523-4fb8-923a-4aea44f8eb8e" />
+<img width="1908" height="902" alt="Screenshot 2026-12-08 110927" src="https://github.com/user-attachments/assets/c70c0e22-7f36-4327-ba49-9086aef034cd" />
+<img width="1887" height="847" alt="Screenshot 2026-12-08 110948" src="https://github.com/user-attachments/assets/d70dcfdd-a9b2-42a5-a80c-714f525148f2" />
+<img width="1886" height="902" alt="Screenshot 2026-12-08 111006" src="https://github.com/user-attachments/assets/7c9c9dc8-204b-4b99-bdab-0260aea66cfe" />
 
 
 ## RESULT:
